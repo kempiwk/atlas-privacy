@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- GENERATED from src/content/privacyPolicy.ts by scripts/build-privacy-html.js — do not edit by hand. -->
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -6,15 +7,8 @@
   <title>Atlas — Privacy Policy</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      background: #0f0f0f;
-      color: #e0e0e0;
-      max-width: 680px;
-      margin: 0 auto;
-      padding: 48px 24px 80px;
-      line-height: 1.7;
-    }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0f0f0f; color: #e0e0e0;
+      max-width: 680px; margin: 0 auto; padding: 48px 24px 80px; line-height: 1.7; }
     h1 { font-size: 2rem; font-weight: 800; color: #fff; margin-bottom: 6px; }
     .updated { font-size: 0.875rem; color: #666; margin-bottom: 40px; }
     h2 { font-size: 1.05rem; font-weight: 700; color: #fff; margin: 36px 0 10px; }
@@ -24,12 +18,11 @@
     ul li::before { content: "·"; position: absolute; left: 0; color: #555; }
     a { color: #007aff; text-decoration: none; }
     a:hover { text-decoration: underline; }
-    .brand { font-size: 0.8rem; color: #444; margin-top: 60px; border-top: 1px solid #222; padding-top: 20px; }
   </style>
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: June 2026</p>
+  <p class="updated">Last updated: 9 October 2026</p>
 
   <h2>Overview</h2>
   <p>Atlas is a personal fitness tracking app for iOS. Your data belongs to you. We do not sell, share, or monetise your personal information in any way.</p>
@@ -37,45 +30,47 @@
   <h2>Data we collect</h2>
   <p>Atlas only collects data you explicitly enter or approve:</p>
   <ul>
-    <li>Workout logs — exercises, sets, reps, weight, duration, RPE</li>
+    <li>Workout logs — exercises, sets, reps, weight, duration, RPE, notes</li>
+    <li>Workout templates, goals and custom exercises you create, and notes or settings you add to exercises</li>
     <li>Body measurements you log (weight, body fat, chest, etc.)</li>
-    <li>Apple Health data you choose to connect (steps, active calories, body weight, workouts)</li>
-    <li>App preferences (units, settings)</li>
+    <li>Profile details you enter (name, height, weight, gender, injury notes) and app preferences (units, settings)</li>
+    <li>Apple Health data you choose to connect (steps, active calories, body weight, workouts, heart rate)</li>
     <li>Your email address, when you sign in with Apple ID (used solely to identify your account; we do not send marketing emails)</li>
   </ul>
 
   <h2>Where data is stored</h2>
   <ul>
-    <li>All data is stored locally on your device using a SQLite database. The database file is protected by iOS full-disk encryption and is only accessible while your device is unlocked.</li>
-    <li>If you sign in with Apple ID, your workouts, goals, measurements, and custom exercises are also backed up to Supabase (our cloud database) so you can restore your data on a new device. Supabase stores data in EU data centres and does not use your data for advertising.</li>
-    <li>When you sign in with Apple ID, Apple provides us with your account identifier and email address (or Apple's private relay address if you choose Hide My Email). We do not receive your name.</li>
-    <li>We do not store data on any third-party advertising or analytics platforms</li>
+    <li>All data is stored on your device in a local database, protected by iOS data protection (it is encrypted by iOS and only accessible while your device is unlocked).</li>
+    <li>If you sign in with Apple ID, your workouts, templates, goals, measurements, custom exercises, exercise notes and settings, profile details and app preferences are also stored in Supabase (our cloud database) so you can restore them on a new device and keep your devices in sync. Supabase stores this data in an EU data centre (Ireland) and does not use it for advertising.</li>
+    <li>When you sign in with Apple ID, Apple provides us with your account identifier and email address (or Apple’s private relay address if you choose Hide My Email). We do not receive your name from Apple.</li>
+    <li>We do not use any advertising or analytics services.</li>
   </ul>
 
   <h2>Apple Health</h2>
   <ul>
-    <li>Atlas reads Health data only to display it within the app</li>
-    <li>Atlas writes workouts to Apple Health only when you enable this in Settings</li>
-    <li>Health data is never uploaded to any server</li>
-    <li>You can revoke Health access at any time in iOS Settings → Privacy → Health</li>
+    <li>Atlas reads Health data only to display it within the app.</li>
+    <li>Atlas writes workouts to Apple Health only when you enable this in Settings.</li>
+    <li>Data read from Apple Health is never uploaded to our servers.</li>
+    <li>You can revoke Health access at any time in iOS Settings → Privacy &amp; Security → Health.</li>
   </ul>
 
   <h2>Data sharing</h2>
-  <p>We do not sell, rent, or share your personal data with any third parties. The only external service used is Supabase (cloud backup, optional) which stores data in an EU data centre under strict access controls.</p>
+  <p>We do not sell, rent, or share your personal data with any third parties. The only external service used is Supabase (cloud backup and sync, optional), which stores data in an EU data centre under strict access controls.</p>
 
   <h2>Data deletion</h2>
+  <p>When you delete an item (for example a workout), it is removed from your devices. In your cloud backup it is marked as deleted so it is also removed from your other devices; its contents (sets, exercises) are deleted, and the remaining record is erased when you delete your account.</p>
   <p>To delete all local data: delete the Atlas app from your device.</p>
-  <p>To delete your cloud-backed data and account, use the "Delete Account" option in Profile. All data is deleted immediately. You can also email us to request deletion: <a href="mailto:support.kemp.labs@gmail.com">support.kemp.labs@gmail.com</a></p>
+  <p>To delete your cloud data and account: use “Delete Account” in Profile. All your data on our servers is deleted immediately. You can also email us to request deletion.</p>
+  <p><a href="mailto:support.kemp.labs@gmail.com?subject=Atlas%20data%20deletion%20request">support.kemp.labs@gmail.com</a></p>
 
   <h2>Children</h2>
   <p>Atlas is not directed at children under 13. We do not knowingly collect data from children.</p>
 
   <h2>Changes to this policy</h2>
-  <p>If we make material changes to this policy, we will update the date at the top of this page. Continued use of the app after changes constitutes acceptance.</p>
+  <p>If we make material changes to this policy, we will update the date at the top. Continued use of the app after changes constitutes acceptance.</p>
 
   <h2>Contact</h2>
-  <p>Questions about this policy? <a href="mailto:support.kemp.labs@gmail.com">support.kemp.labs@gmail.com</a></p>
-
-  <p class="brand">Atlas — Your training, tracked.</p>
+  <p>Questions about this policy? Reach us at:</p>
+  <p><a href="mailto:support.kemp.labs@gmail.com">support.kemp.labs@gmail.com</a></p>
 </body>
 </html>
