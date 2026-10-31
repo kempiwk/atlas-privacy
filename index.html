@@ -22,55 +22,62 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 9 October 2026</p>
+  <p class="updated">Last updated: 31 October 2026</p>
 
-  <h2>Overview</h2>
-  <p>Atlas is a personal fitness tracking app for iOS. Your data belongs to you. We do not sell, share, or monetise your personal information in any way.</p>
-
-  <h2>Data we collect</h2>
-  <p>Atlas only collects data you explicitly enter or approve:</p>
+  <h2>In short</h2>
   <ul>
-    <li>Workout logs — exercises, sets, reps, weight, duration, RPE, notes</li>
-    <li>Workout templates, goals and custom exercises you create, and notes or settings you add to exercises</li>
-    <li>Body measurements you log (weight, body fat, chest, etc.)</li>
-    <li>Profile details you enter (name, height, weight, gender, injury notes) and app preferences (units, settings)</li>
-    <li>Apple Health data you choose to connect (steps, active calories, body weight, workouts, heart rate)</li>
-    <li>Your email address, when you sign in with Apple ID (used solely to identify your account; we do not send marketing emails)</li>
+    <li>Atlas has no account and no server of its own. Everything you log stays on your iPhone.</li>
+    <li>We do not use analytics, tracking or ads, and we never sell data.</li>
+    <li>Atlas connects to the internet only to check for app updates (see below).</li>
   </ul>
 
-  <h2>Where data is stored</h2>
-  <ul>
-    <li>All data is stored on your device in a local database, protected by iOS data protection (it is encrypted by iOS and only accessible while your device is unlocked).</li>
-    <li>If you sign in with Apple ID, your workouts, templates, goals, measurements, custom exercises, exercise notes and settings, profile details and app preferences are also stored in Supabase (our cloud database) so you can restore them on a new device and keep your devices in sync. Supabase stores this data in an EU data centre (Ireland) and does not use it for advertising.</li>
-    <li>When you sign in with Apple ID, Apple provides us with your account identifier and email address (or Apple’s private relay address if you choose Hide My Email). We do not receive your name from Apple.</li>
-    <li>We do not use any advertising or analytics services.</li>
-  </ul>
+  <h2>Who we are</h2>
+  <p>Atlas is made by Willem-Jan Kemperink, a private individual in the Netherlands. He decides why and how the data described in this policy is processed, which makes him the controller under the EU General Data Protection Regulation (GDPR). You can reach him at:</p>
+  <p><a href="mailto:support.kemp.labs@gmail.com">support.kemp.labs@gmail.com</a></p>
+
+  <h2>What stays on your iPhone</h2>
+  <p>What you enter in Atlas is stored in the app’s own storage on your iPhone: workouts, sets, notes, templates, goals, custom exercises, body measurements, and the optional profile details and injury notes you add, plus your settings. None of it is sent to us, so we never see it.</p>
+  <p>Like other app data, it is included in your iPhone backup (iCloud or your computer) if you have backups turned on. That backup is managed by you and Apple, not by us.</p>
+  <p>You can export all of it as a backup file (Profile → Your data) and save or share that file wherever you choose. The same goes for the workout share card image. Where a file goes is up to you; it does not pass through us.</p>
+  <p>Rest-timer and guided-session alerts are local notifications: Atlas schedules them on your iPhone, and no notification server is involved.</p>
+  <p>The Home Screen widget and the Live Activity show figures from Atlas, such as your goal progress (including steps) and the workout in progress. They read them from a storage area on your iPhone that only Atlas and its widget can use.</p>
 
   <h2>Apple Health</h2>
+  <p>Apple Health is optional. Atlas asks for access when you first use a feature that needs it, and you choose which categories to allow.</p>
   <ul>
-    <li>Atlas reads Health data only to display it within the app.</li>
-    <li>Atlas writes workouts to Apple Health only when you enable this in Settings.</li>
-    <li>Data read from Apple Health is never uploaded to our servers.</li>
-    <li>You can revoke Health access at any time in iOS Settings → Privacy &amp; Security → Health.</li>
+    <li>Atlas can read: steps, active energy, body weight, body fat percentage, workouts, heart rate, resting heart rate, and your date of birth (used only to calculate heart-rate zones).</li>
+    <li>Atlas writes to Apple Health only if you turn on Write to Health → Workouts (Profile → Apple Health). It then saves each finished workout as a strength training session with its start and end time and an estimated calorie count.</li>
+    <li>Apple Health can wake Atlas in the background when new steps or active energy arrive, so the widget stays up to date.</li>
+    <li>Health data stays on your iPhone. It is never sent to us or anyone else, and never used for advertising or marketing.</li>
+    <li>You can change or revoke access at any time in iOS Settings → Privacy &amp; Security → Health → Atlas.</li>
   </ul>
 
-  <h2>Data sharing</h2>
-  <p>We do not sell, rent, or share your personal data with any third parties. The only external service used is Supabase (cloud backup and sync, optional), which stores data in an EU data centre under strict access controls.</p>
+  <h2>What leaves your iPhone</h2>
+  <p>One kind of request goes to an outside service: the update check. It contains none of your workouts, measurements or Health data, and it is not linked to your name or to an account.</p>
+  <ul>
+    <li>What happens. Each time Atlas starts, it asks Expo’s update service (u.expo.dev) whether a newer version of the app’s code is available and, if so, downloads it, so fixes reach you without a full App Store update.</li>
+    <li>What Expo receives. Your IP address, your iPhone’s operating system, the app version, and a random identifier that Atlas creates when it is installed (it is deleted when you delete the app).</li>
+    <li>Who. Expo is run by 650 Industries, Inc. in the United States. It handles these requests on our behalf, as our processor, and keeps the data only as long as reasonably necessary to deliver updates (expo.dev/privacy). We see only totals, such as how many installations have downloaded an update.</li>
+    <li>Transfer outside the EU. The transfer to the United States is covered by the European Commission’s Standard Contractual Clauses, which Expo applies in its terms of service. Expo also states that it is certified under the EU-U.S. Data Privacy Framework.</li>
+    <li>Legal basis. Our legitimate interest in delivering fixes quickly and reliably (GDPR art. 6(1)(f)).</li>
+  </ul>
 
-  <h2>Data deletion</h2>
-  <p>When you delete an item (for example a workout), it is removed from your devices. In your cloud backup it is marked as deleted so it is also removed from your other devices; its contents (sets, exercises) are deleted, and the remaining record is erased when you delete your account.</p>
-  <p>To delete all local data: delete the Atlas app from your device.</p>
-  <p>To delete your cloud data and account: use “Delete Account” in Profile. All your data on our servers is deleted immediately. You can also email us to request deletion.</p>
-  <p><a href="mailto:support.kemp.labs@gmail.com?subject=Atlas%20data%20deletion%20request">support.kemp.labs@gmail.com</a></p>
+  <h2>When you contact us or join the beta</h2>
+  <ul>
+    <li>Email. If you email us, we receive your email address and what you write, and use it only to answer you and to improve Atlas. We delete it within 12 months after the conversation ends, so that a follow-up question or a returning bug can still be traced back. Legal basis: our legitimate interest in answering you (art. 6(1)(f)).</li>
+    <li>TestFlight beta. If you join the Atlas beta, Apple shares the name and email address you were invited with, and any feedback, screenshots or crash reports you choose to send through TestFlight. We use them only to run the beta, and remove them from App Store Connect within 3 months after the beta ends or you leave it. Legal basis: our legitimate interest in running the beta you joined (art. 6(1)(f)).</li>
+    <li>App Store statistics. Apple gives us download numbers and, if you allowed “Share with App Developers” in iOS settings, anonymised usage statistics and crash reports. Apple collects these under its own privacy policy and is responsible for them; we see them only in aggregate or without your identity.</li>
+  </ul>
+
+  <h2>Your rights</h2>
+  <p>Because your Atlas data is only on your iPhone, you are in control of it: you can view and change it in the app, export it as a file (data portability), and erase all of it by deleting the Atlas app. Restoring an iPhone backup made before that brings it back, so delete such backups too if you want it gone everywhere.</p>
+  <p>For anything we do hold (emails, beta details), you have the right to access, correct or erase it, to restrict or object to its use, and to receive it in a portable form. Email us and we will answer within one month.</p>
+  <p>You also have the right to complain to the Dutch data protection authority, the Autoriteit Persoonsgegevens (autoriteitpersoonsgegevens.nl), or the authority in your own country.</p>
 
   <h2>Children</h2>
-  <p>Atlas is not directed at children under 13. We do not knowingly collect data from children.</p>
+  <p>Atlas is not meant for children under 13.</p>
 
   <h2>Changes to this policy</h2>
-  <p>If we make material changes to this policy, we will update the date at the top. Continued use of the app after changes constitutes acceptance.</p>
-
-  <h2>Contact</h2>
-  <p>Questions about this policy? Reach us at:</p>
-  <p><a href="mailto:support.kemp.labs@gmail.com">support.kemp.labs@gmail.com</a></p>
+  <p>When what Atlas stores or sends changes, we update this policy and the date at the top. The current version is always in the app (Profile → Privacy Policy) and on this page.</p>
 </body>
 </html>
