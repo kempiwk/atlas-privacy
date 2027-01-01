@@ -22,13 +22,13 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 31 December 2026</p>
+  <p class="updated">Last updated: 1 January 2027</p>
 
   <h2>In short</h2>
   <ul>
-    <li>You can use Atlas without an account. Then everything you log stays on your iPhone, and nothing is sent to us.</li>
-    <li>An account is optional. If you make one, a copy of your training log is kept on our server, so it survives a lost phone and follows you to a new one. You can delete the account and that copy at any time.</li>
-    <li>Your body weight, height, body measurements, goals about your body, injury notes and everything from Apple Health are never sent to us, with or without an account.</li>
+    <li>Atlas needs an account. It keeps a copy of your training log on our server, so your log survives a lost phone and follows you to a new one. You can delete the account and that copy at any time.</li>
+    <li>Nothing is sent before you have read what is stored and agreed to it.</li>
+    <li>Your body weight, height, body measurements, goals about your body, injury notes and everything from Apple Health are never sent to us. They stay on your iPhone.</li>
     <li>We do not use analytics, tracking or ads, and we never sell data.</li>
   </ul>
 
@@ -37,17 +37,18 @@
   <p><a href="mailto:support.kemp.labs@gmail.com">support.kemp.labs@gmail.com</a></p>
 
   <h2>What stays on your iPhone</h2>
-  <p>What you enter in Atlas is stored in the app’s own storage on your iPhone: workouts, sets, notes, templates, goals, custom exercises, body measurements, and the optional profile details and injury notes you add, plus your settings. Without an account none of it is sent to us, so we never see it.</p>
-  <p>Some of it stays on your iPhone even if you make an account: your body weight, height and gender, your body measurements, your goals for body weight, body fat or resting heart rate, and your injury notes.</p>
+  <p>What you enter in Atlas is stored in the app’s own storage on your iPhone: workouts, sets, notes, templates, goals, custom exercises, body measurements, and the optional profile details and injury notes you add, plus your settings. Atlas works from that storage, also when you have no connection.</p>
+  <p>Some of it never leaves your iPhone: your body weight, height and gender, your body measurements, your goals for body weight, body fat or resting heart rate, and your injury notes.</p>
   <p>Like other app data, it is included in your iPhone backup (iCloud or your computer) if you have backups turned on. That backup is managed by you and Apple, not by us.</p>
   <p>You can export all of it as a backup file (Profile → Your data) and save or share that file wherever you choose. The same goes for the workout share card image. Where a file goes is up to you; it does not pass through us.</p>
+  <p>You can restore a backup file in the same place once you are signed in. Atlas adds what is in the file and not yet on your iPhone, and removes or replaces nothing. What belongs to your training log then goes to your account like anything else you log; the rest stays on your iPhone.</p>
   <p>Rest-timer and guided-session alerts are local notifications: Atlas schedules them on your iPhone, and no notification server is involved.</p>
   <p>The Home Screen widget and the Live Activity show figures from Atlas, such as your goal progress (including steps) and the workout in progress. They read them from a storage area on your iPhone that only Atlas and its widget can use.</p>
 
-  <h2>An Atlas account (optional)</h2>
-  <p>You can make an account with Sign in with Apple (Profile → Back up and sync). It exists for one purpose: to keep a copy of your training log online, so that a lost or new phone does not cost you your history: sign in there and your log is back. Atlas works fully without it.</p>
-  <p>Before the account is made and before anything is uploaded, Atlas shows what will be stored and asks for your agreement. A training log can say something about your health, so we store it only with your explicit consent (GDPR art. 6(1)(a) and art. 9(2)(a)). Atlas notes in your account which text you agreed to and when, so that we can show the consent was given. You can withdraw it at any time by deleting the account, which is as easy as making one.</p>
-  <p>The account is your choice: you do not have to give us any data, and without an account you miss nothing but the online copy. We use the data only to keep and sync your log. We make no automated decisions about you and build no profile of you.</p>
+  <h2>An Atlas account</h2>
+  <p>To use Atlas you make an account with Sign in with Apple, on the first screen of the app. The account exists for one purpose: to keep a copy of your training log online, so that a lost or new phone does not cost you your history: sign in there and your log is back.</p>
+  <p>Before the account is made and before anything is uploaded, Atlas shows what will be stored and asks for your agreement. A training log can say something about your health, so we store it only with your explicit consent (GDPR art. 6(1)(a) and art. 9(2)(a)). Atlas notes in your account which text you agreed to and when, so that we can show the consent was given. You can withdraw it at any time by deleting the account, which is as easy as making one. To use Atlas after that, you make a new account.</p>
+  <p>You do not have to give us this data, but Atlas cannot be used without an account: if you do not agree, no account is made, nothing is sent, and the app does not open. We use the data only to keep and sync your log. We make no automated decisions about you and build no profile of you.</p>
   <ul>
     <li>What goes to your account: your workouts (exercises, sets, weights, reps, times, distances and your notes), your templates and collections, the exercises you made or changed, your goals for training and activity, your app settings (units, timers, chart choices and the name in your profile), and the note of your agreement (which text, and when).</li>
     <li>What Apple gives us when you sign in: an identifier for your Apple account and an email address. In Apple’s sign-in sheet you can choose to hide your real address; we then get a relay address from Apple. We use the address only as part of your account, not to send you marketing.</li>
@@ -57,8 +58,8 @@
     <li>The connection: the app talks to the server over an encrypted connection, and the server sees the IP address of that connection, as any online service does. Supabase keeps technical logs of connections and sign-ins, which can hold your account’s identifier and that IP address, for a limited time under its own retention rules.</li>
     <li>Who can read it: your account can read and change only its own data. We can technically reach the database to keep the service running; we do not look at your log, except when you ask us for help with it or the law requires it.</li>
     <li>How long it is kept: until you delete the account. Something you delete in the app is erased from the server at that moment: what it held is emptied and the exercises and sets under it are removed. An empty marker stays in your account (an identifier and the time of deletion, nothing you wrote), so that your other phones delete the item too. The markers go when the account is deleted. We make no backups of the database ourselves. Supabase can keep backups and technical logs for a limited time under its own retention rules; they are used for nothing else and expire on their own.</li>
-    <li>Signing out removes your Atlas data from that iPhone. The copy in your account stays as it is and comes back when you sign in again. What never goes to your account is on that iPhone only, so signing out deletes it for good; Atlas says so first and offers to export a backup.</li>
-    <li>Deleting the account (Profile → Account → Delete Account) erases the account and your training log from our database at once. What can remain for a limited time are Supabase’s technical logs and backups described above. Atlas asks Apple to confirm that it is you, and uses that confirmation to end the link between Atlas and your Apple Account too; nothing of it is kept. If that link could not be ended, Atlas tells you where to end it yourself in iOS Settings. Deleting the account also removes your Atlas data from that iPhone, as signing out does; Atlas says so first and offers to export a backup. A backup file you exported stays where you saved it.</li>
+    <li>Signing out removes your Atlas data from that iPhone. The copy in your account stays as it is and comes back when you sign in again. What never goes to your account is on that iPhone only, so signing out deletes it for good; Atlas says so first and offers to export a backup, which you can restore after you sign in again.</li>
+    <li>Deleting the account (Profile → Account → Delete Account) erases the account and your training log from our database at once. What can remain for a limited time are Supabase’s technical logs and backups described above. Atlas asks Apple to confirm that it is you, and uses that confirmation to end the link between Atlas and your Apple Account too; nothing of it is kept. If that link could not be ended, Atlas tells you where to end it yourself in iOS Settings. Deleting the account also removes your Atlas data from that iPhone, as signing out does; Atlas says so first and offers to export a backup. A backup file you exported stays where you saved it, and can be restored in a new account.</li>
   </ul>
 
   <h2>Apple Health</h2>
@@ -74,8 +75,8 @@
   </ul>
 
   <h2>What leaves your iPhone</h2>
-  <p>Without an account: nothing, unless you send it yourself. Without an account, Atlas does not connect to the internet: the exercise pictures and clips are part of the app, and new versions reach you through the App Store like those of any other app.</p>
-  <p>With an account: the training log described under “An Atlas account”, to our server and to the other phones you sign in on. Nothing else.</p>
+  <p>Until you sign in: nothing. Until then Atlas does not connect to the internet: the exercise pictures and clips are part of the app, and new versions reach you through the App Store like those of any other app.</p>
+  <p>Once you are signed in: the training log described under “An Atlas account”, to our server and to the other phones you sign in on. Nothing else.</p>
   <p>A backup file or share image you export goes where you choose to save or send it. An email you send us goes to our mailbox (see below).</p>
 
   <h2>Others who handle data</h2>
@@ -90,7 +91,7 @@
 
   <h2>Your rights</h2>
   <p>What is on your iPhone is in your control: you can view and change it in the app, export it as a file (data portability), and erase all of it by deleting the Atlas app. Restoring an iPhone backup made before that brings it back, so delete such backups too if you want it gone everywhere.</p>
-  <p>If you have an account, the copy on our server is the same log you see in the app: you can view and correct it there, take it with you with the export file, and erase it with Delete Account (Profile → Account), which also withdraws your consent and removes your Atlas data from that iPhone; export a backup first if you want to keep your log. Withdrawing consent does not make what was stored before it unlawful.</p>
+  <p>The copy on our server is the same log you see in the app: you can view and correct it there, take it with you with the export file, and erase it with Delete Account (Profile → Account), which also withdraws your consent and removes your Atlas data from that iPhone; export a backup first if you want to keep your log. Withdrawing consent does not make what was stored before it unlawful.</p>
   <p>For anything else we hold (emails, beta details), and for any question about your account, you have the right to access, correct or erase it, to restrict or object to its use, and to receive it in a portable form. Email us and we will answer within one month.</p>
   <p>You also have the right to complain to the Dutch data protection authority, the Autoriteit Persoonsgegevens (autoriteitpersoonsgegevens.nl), or the authority in your own country.</p>
 
